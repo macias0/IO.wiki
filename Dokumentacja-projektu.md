@@ -2,6 +2,10 @@
 
 ## <p align="center"><b>Dokumentacja gry <u><i>"Statki"</i><u></b></p>
 
+<br><br>
+
+# **<p align="center">Spis Treści</p>**
+
 
 **1. Opis projektu**
 * Założenia
