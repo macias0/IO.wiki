@@ -74,4 +74,6 @@ Klasa `Mediator` jak sama nazwa wskazuje jest mediatorem, ponieważ komunikuje s
 Wszystkie klasy (c++) w tym projekcie korzystają z tego wzorca, ponieważ oddzielają interfejs od implementacji rozmieszczając je odpowiednio w plikach `*.h` i `*.cpp`.
 
 **<u>RAII</u>**<br>
-_Zabór Zasobu Jest Inicjalizacją_ (Resource Acquisition Is Initialization)
+_Zabór Zasobu Jest Inicjalizacją_ (Resource Acquisition Is Initialization) - z tego wzorca korzysta klasa `Network`, ponieważ używa `QScopedPointer` który w momencie jego niszczenia, niszczy tez obiekt przypisany do niego, w tym przypadku sockety i serwer.<br>
+[Network.h](../blob/master/src/cpp/network.h#L64-L66)<br>
+
