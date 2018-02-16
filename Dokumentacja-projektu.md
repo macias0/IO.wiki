@@ -26,8 +26,6 @@
 
 ***
 
-<br>
-
 
 # **<p align="center">1. Opis projektu</p>**
 
