@@ -67,6 +67,8 @@ Diagram sekwencyjny opisujący łączenie aplikacji z wykorzystaniem sieci.
 
 **<u>Mediator</u>**
 
+Służy do łączenia logiki gry z GUI. cała komunikacja przetwarzana jest właśnie przez tę klasę.
+
 Zmienne readonly, ich zmiana wywołuje aktualizację GUI:
 
 * `EView::View activeView` - ekran wyświetlany aktualnie przez GUI
@@ -104,10 +106,15 @@ Sygnały nasłuchiwane przez GUI:
 
 **<u>Network</u>**
 
+Klasa odpowiedzialna za łączenie graczy ze sobą oraz komunikacji poprzez sieć. Jest wykorzystywana w postaci singletona w klasie `Mediator`.
+
 **<u>NetworkAction</u>**
+
+Pojedyncza akcja przesyłana przez sieć. Możliwe rodzaje akcji to "Shot", "BoardExchange", "Surrend".
 
 **<u>ViewsManager</u>**
 
+Obiekt odpowiedzialny za zmianę aktualnie wyświetlanego ekranu. Nasłuchuję na zmienną `activeView`, klasy `Mediator` i w zależności od jej wartości aktywuje odpowiedni widok.
 
 ***
 
