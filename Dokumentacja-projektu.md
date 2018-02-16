@@ -12,17 +12,20 @@
 * Założenia
 * Problemy
 * Podstawowe moduły
-<br>
 
-**2. Diagramy UML**
-
-.
-.
-.
-
+**2. Moduły**
+* Mediator
+* Network
+* NetworkAction
+* ViewsManager
 
 **3. Wzorce projektowe**
-
+* Klient-Serwer
+* Obserwator
+* Singleton
+* Mediator
+* Most
+* RAII
 
 ***
 
@@ -57,11 +60,18 @@ Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - [
 ***
 
 
-# **<p align="center">2. Diagramy UML</p>**
-.
-.
-.
-<br>
+# **<p align="center">2. Moduły</p>**
+
+**<u>Mediator</u>**
+Moduł łączący logikę zapisaną w C++ z GUI pisanym w QML.
+Obsługa rozpoczę
+
+**<u>Network</u>**
+
+**<u>NetworkAction</u>**
+
+**<u>ViewsManager</u>**
+
 
 ***
 
