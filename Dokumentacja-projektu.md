@@ -146,5 +146,5 @@ _Zabór Zasobu Jest Inicjalizacją_ (Resource Acquisition Is Initialization) - z
 
 **<u>Iterator</u>**<br>
 Obiekt zapewniający sekwencyjny dostęp do podobiektów zgrupowanych w większym obiekcie.<br>
-[Network.h](../blob/master/src/cpp/mediator.cpp#L293-L299)<br>
+[Mediator.cpp](../blob/master/src/cpp/mediator.cpp#L293-L299)<br>
 
