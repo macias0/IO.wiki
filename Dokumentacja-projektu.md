@@ -60,4 +60,8 @@ Gracz tworzący grę jest serwerem - udostępnia usługę gry i czeka na połąc
 
 **<u>Obserwator</u>**<br>
 Cały mechanizm sygnałów w Qt działają w oparciu o ten wzorzec. Kiedy łączymy jakiś slot do sygnału to sygnał staje się obserwowanym, a sloty do niego podłączone - obserwującymi.<br>
-[Obserwowany](../blob/master/src/cpp/network.cpp#L7)<br>
+[Łączenie sygnału ze slotem](../blob/master/src/cpp/network.cpp#L7)<br>
+
+**<u>Singleton</u>**<br>
+Klasa `Network` jest singletonem, ponieważ nie przewidujemy połączenia z więcej niż jednym graczem podczas rozgrywki.<br>
+[Network.h](../blob/master/src/cpp/network.h#L25-29)<br>
