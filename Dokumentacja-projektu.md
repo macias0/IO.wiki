@@ -36,7 +36,7 @@ Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - '
 * W grze bierze udział 2 graczy
 * Gra odbywa się w sieci lokalnej (LAN)
 * Zespól projektowy składa się z 2 osób
-* Gra jest wykonana w technologii multiplatformowej Qt (C++/QML) co pozwala na jej uruchomienie na bardzo wielu systemach operacyjnych (Windows, Linux, OS X, Android, iOS, ...)
+* Gra jest wykonana w technologii multiplatformowej Qt (C++/QML) co pozwala na jej uruchomienie na bardzo wielu systemach operacyjnych (m.in Windows, Linux, OS X, Android, iOS, ...)
 * Obaj gracze musza znajdować się w tej samej sieci LAN, aby nawiązać połączenie
 * Połączenie dwóch graczy odbywa się automatycznie, tworząc stół gracz zaczyna rozgłaszać swój adres w sieci, dołączający do stołu nasłuchuje i gdy napotka na wiadomość, dołącza do serwera
 
