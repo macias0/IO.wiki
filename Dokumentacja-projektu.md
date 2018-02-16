@@ -54,6 +54,6 @@ Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - '
 
 # **<p align="center">3. Wzorce projektowe</p>**
 **Klient-Serwer**<br>
-Gracz tworzący grę jest serwerem - udostępnia usługę gry i czeka na połączenie gracza dołączającego, który jest klientem.
+Gracz tworzący grę jest serwerem - udostępnia usługę gry i czeka na połączenie gracza dołączającego, który jest klientem.<br>
 [Klient](../blob/master/src/cpp/network.h#L65)<br>
 [Serwer](../blob/master/src/cpp/network.h#L64)<br>
