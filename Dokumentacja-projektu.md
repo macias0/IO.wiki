@@ -69,3 +69,6 @@ Klasa `Network` jest singletonem, ponieważ nie przewidujemy połączenia z wię
 **<u>Fasada</u>**<br>
 Klasa `Mediator` jest fasadą, ponieważ komunikuje się z wieloma innymi klasami, a do QML'a wystawia tylko prosty interfejs<br>
 [Mediator](../blob/master/src/cpp/mediator.h)
+
+**<u>Most</u>**<br>
+Wszystkie klasy (c++) w tym projekcie korzystają z tego wzorca, ponieważ oddzielają interfejs od implementacji rozmieszczając je odpowiednio w plikach `*.h` i `*.cpp`.
