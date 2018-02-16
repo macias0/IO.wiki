@@ -39,8 +39,10 @@ Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - '
 * Gra jest wykonana w technologii multiplatformowej Qt (C++/QML) co pozwala na jej uruchomienie na bardzo wielu systemach operacyjnych (m.in Windows, Linux, OS X, Android, iOS, ...)
 * Obaj gracze musza znajdować się w tej samej sieci LAN, aby nawiązać połączenie
 * Połączenie dwóch graczy odbywa się automatycznie, tworząc stół gracz zaczyna rozgłaszać swój adres w sieci, dołączający do stołu nasłuchuje i gdy napotka na wiadomość, dołącza do serwera
-* Kod źródłowy przechowywany jest na repozytorium [github](https://github.com/macias0/IO)
+* Kod źródłowy przechowywany jest na repozytorium [github](https://github.com/macias0/IO) i jest objęty licencją [LGPL-3.0](https://github.com/macias0/IO/blob/master/LICENSE)
+
 
 **Problemy**
 * Termin oddania projektu
 * Dostępność czasowa członków zespołu
+* Zerowy budżet :)
