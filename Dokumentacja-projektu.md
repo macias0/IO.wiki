@@ -51,3 +51,7 @@ Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - '
 * Moduł prezentacji (pliki QML) - odpowiadają za warstwę wizualną aplikacji i interakcje z użytkownikiem
 * Moduł sieciowy - odpowiada nawiązanie połączenia i wymianę danych z drugim graczem
 * Moduł logiczny - spaja oba powyższe moduły
+
+# **<p align="center">3. Wzorce projektowe</p>**
+
+[I'm a relative reference to a repository file](../blob/master/src/Statki.pro)
