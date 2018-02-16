@@ -62,9 +62,45 @@ Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - [
 
 # **<p align="center">2. Moduły</p>**
 
+Diagram sekwencyjny opisujący łączenie aplikacji z wykorzystaniem sieci.
+![](https://raw.githubusercontent.com/macias0/IO/master/docs/sequence_diagram_client-server_connection.png)
+
 **<u>Mediator</u>**
+
+Zmienne readonly, ich zmiana wywołuje aktualizację GUI:
+
+* `EView::View activeView` - ekran wyświetlany aktualnie przez GUI
+* `bool yourTurn` - czy trwa tura gracza
+* `boardIsValid` - czy plansza zawiera potrzebne statki
+* `boardHasErrors` - czy statki są ustawione poprawnie
+* `preparingBoardPhase` - czy trwa faza przygotowywania gry
+* `waitingForEnemyBoard` - czy przeciwnik przygotowuje planszę do gry
+* `waitingToConnect` - czy trwa oczekiwanie na połączenie
 Moduł łączący logikę zapisaną w C++ z GUI pisanym w QML.
 Obsługa rozpoczę
+
+Funkcje wykorzystywane przez GUI:
+
+* `void createServer()` - utwórz serwer gry
+* `void joinGame()` - dołącz do gry
+* `void exitGame()` - zamknij grę
+* `void playerIsReady()` - zaakceptuj przygotowaną planszę
+* `void toggleFirstTile(int x, int y)` - przestaw pierwsze pole planszy
+* `void toggleTile(int x, int y)` - przestaw pole planszy
+* `void attackTile(int x, int y)` - zaatakuj pole
+* `void surrender()` - poddaj się
+* `void goBackToMainMenu()` - wróc do głównego menu
+* `void showCredits()` - wyświetl napisy końcowe
+* `void exitFromCredits()` - zamknij napisy końcowe
+
+Sygnały nasłuchiwane przez GUI:
+
+* `prepareToNewGame()` - przygotuj się do nowej gry
+* `renderShip(int id, int x, int y)` - wyświetl statek na planszy
+* `removeShip(int id)` - usuń statek z planszy
+* `renderShot(int x, int y, bool accurate, bool enemyBoard)` - wyświetl strzał na planszy. Jeśli `accurate == true`, to trafiony został statek. Jeśli `enemyBoard == true`, strzał został wykonany na planszy przeciwnika. W przeciwnym razie strzał został oddany na naszej planszę.
+* `newMessageToDisplay(QString message)` - wyświetl krótką wiadomość
+
 
 **<u>Network</u>**
 
