@@ -53,5 +53,6 @@ Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - '
 * Moduł logiczny - spaja oba powyższe moduły
 
 # **<p align="center">3. Wzorce projektowe</p>**
-**Klient-Serwer**
-[Klient](../blob/master/src/cpp/network.h#L64)
+**Klient-Serwer**<br>
+[Klient](../blob/master/src/cpp/network.h#L65)<br>
+[Serwer](../blob/master/src/cpp/network.h#L64)<br>
