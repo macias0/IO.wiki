@@ -57,3 +57,7 @@ Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - '
 Gracz tworzący grę jest serwerem - udostępnia usługę gry i czeka na połączenie gracza dołączającego, który jest klientem.<br>
 [Klient](../blob/master/src/cpp/network.h#L65)<br>
 [Serwer](../blob/master/src/cpp/network.h#L64)<br>
+
+**Obserwator**
+Cały mechanizm sygnałów w Qt działają w oparciu o ten wzorzec. Kiedy łączymy jakiś slot do sygnału to sygnał staje się obserwowanym, a sloty do niego podłączone - obserwującymi.<br>
+[Obserwowany](../blob/master/src/cpp/network.cpp#L7)<br>
