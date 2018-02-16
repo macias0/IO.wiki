@@ -26,6 +26,7 @@
 * Mediator
 * Most
 * RAII
+* Iterator
 
 ***
 
@@ -142,4 +143,8 @@ Wszystkie klasy (c++) w tym projekcie korzystają z tego wzorca, ponieważ oddzi
 **<u>RAII</u>**<br>
 _Zabór Zasobu Jest Inicjalizacją_ (Resource Acquisition Is Initialization) - z tego wzorca korzysta klasa `Network`, ponieważ używa `QScopedPointer` który w momencie jego niszczenia, niszczy tez obiekt przypisany do niego, w tym przypadku sockety i serwer.<br>
 [Network.h](../blob/master/src/cpp/network.h#L64-L66)<br>
+
+**<u>Iterator</u>**<br>
+Obiekt zapewniający sekwencyjny dostęp do podobiektów zgrupowanych w większym obiekcie.<br>
+[Network.h](../blob/master/src/cpp/mediator.cpp#L293-L299)<br>
 
