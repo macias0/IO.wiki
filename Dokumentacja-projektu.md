@@ -72,3 +72,6 @@ Klasa `Mediator` jak sama nazwa wskazuje jest mediatorem, ponieważ komunikuje s
 
 **<u>Most</u>**<br>
 Wszystkie klasy (c++) w tym projekcie korzystają z tego wzorca, ponieważ oddzielają interfejs od implementacji rozmieszczając je odpowiednio w plikach `*.h` i `*.cpp`.
+
+**<u>RAII</u>**<br>
+_Zabór Zasobu Jest Inicjalizacją_ (Resource Acquisition Is Initialization)
