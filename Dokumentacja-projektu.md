@@ -29,10 +29,10 @@
 
 # **<p align="center">1. Opis projektu</p>**
 
-**Cele**<br>
+**<u>Cele</u>**<br>
 Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - 'Statki' oraz dokumentacji projektowej aby otrzymać zaliczenie z przedmiotu Inżynieria Oprogramowania.
 
-**Założenia**
+**<u>Założenia</u>**
 * W grze bierze udział 2 graczy
 * Gra odbywa się w sieci lokalnej (LAN)
 * Zespól projektowy składa się z 2 osób
@@ -42,12 +42,12 @@ Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - '
 * Kod źródłowy przechowywany jest na repozytorium [github](https://github.com/macias0/IO) i jest objęty licencją [LGPL-3.0](https://github.com/macias0/IO/blob/master/LICENSE)
 
 
-**Problemy**
+**<u>Problemy</u>**
 * Termin oddania projektu
 * Dostępność czasowa członków zespołu
 * Zerowy budżet :)
 
-**Podstawowe moduły**
+**<u>Podstawowe moduły</u>**
 * Moduł prezentacji (pliki QML) - odpowiadają za warstwę wizualną aplikacji i interakcje z użytkownikiem
 * Moduł sieciowy - odpowiada nawiązanie połączenia i wymianę danych z drugim graczem
 * Moduł logiczny - spaja oba powyższe moduły<br>
