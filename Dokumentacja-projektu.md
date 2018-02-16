@@ -30,7 +30,7 @@
 # **<p align="center">1. Opis projektu</p>**
 
 **<u>Cele</u>**<br>
-Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - 'Statki' oraz dokumentacji projektowej aby otrzymać zaliczenie z przedmiotu Inżynieria Oprogramowania.
+Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - [Statki](https://pl.wikipedia.org/wiki/Okr%C4%99ty) oraz dokumentacji projektowej aby otrzymać zaliczenie z przedmiotu Inżynieria Oprogramowania.
 
 **<u>Założenia</u>**
 * W grze bierze udział 2 graczy
