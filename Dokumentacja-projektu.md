@@ -53,5 +53,5 @@ Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - '
 * Moduł logiczny - spaja oba powyższe moduły
 
 # **<p align="center">3. Wzorce projektowe</p>**
-
-[I'm a relative reference to a repository file](../blob/master/src/Statki.pro)
+**Klient-Serwer**
+[Klient](../../blob/master/src/cpp/network.h#L64)
