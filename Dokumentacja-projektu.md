@@ -30,7 +30,7 @@
 # **<p align="center">1. Opis projektu</p>**
 
 **Cele**<br>
-Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - 'Statki', aby otrzymać zaliczenie z przedmiotu Inżynieria Oprogramowania.
+Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - 'Statki' oraz dokumentacji projektowej aby otrzymać zaliczenie z przedmiotu Inżynieria Oprogramowania.
 
 **Założenia**
 * W grze bierze udział 2 graczy
@@ -39,6 +39,7 @@ Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - '
 * Gra jest wykonana w technologii multiplatformowej Qt (C++/QML) co pozwala na jej uruchomienie na bardzo wielu systemach operacyjnych (m.in Windows, Linux, OS X, Android, iOS, ...)
 * Obaj gracze musza znajdować się w tej samej sieci LAN, aby nawiązać połączenie
 * Połączenie dwóch graczy odbywa się automatycznie, tworząc stół gracz zaczyna rozgłaszać swój adres w sieci, dołączający do stołu nasłuchuje i gdy napotka na wiadomość, dołącza do serwera
+* Kod źródłowy przechowywany jest na repozytorium [github](https://github.com/macias0/IO)
 
 **Problemy**
 * Termin oddania projektu
