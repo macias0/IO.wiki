@@ -64,4 +64,4 @@ Cały mechanizm sygnałów w Qt działają w oparciu o ten wzorzec. Kiedy łącz
 
 **<u>Singleton</u>**<br>
 Klasa `Network` jest singletonem, ponieważ nie przewidujemy połączenia z więcej niż jednym graczem podczas rozgrywki.<br>
-[Network.h](../blob/master/src/cpp/network.h#L25-29)<br>
+[Network.h](../blob/master/src/cpp/network.h#L25-L29)<br>
