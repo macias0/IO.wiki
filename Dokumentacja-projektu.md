@@ -65,3 +65,7 @@ Cały mechanizm sygnałów w Qt działają w oparciu o ten wzorzec. Kiedy łącz
 **<u>Singleton</u>**<br>
 Klasa `Network` jest singletonem, ponieważ nie przewidujemy połączenia z więcej niż jednym graczem podczas rozgrywki.<br>
 [Network.h](../blob/master/src/cpp/network.h#L25-L29)<br>
+
+**<u>Fasada</u>**<br>
+Klasa Mediator jest fasadą, ponieważ komunikuje się z wieloma innymi klasami, a do QML'a wystawia tylko prosty interfejs
+[Mediator](../blob/master/src/cpp/mediator.h)
