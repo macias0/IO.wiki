@@ -60,7 +60,9 @@ Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - '
 
 
 # **<p align="center">2. Diagramy UML</p>**
-
+.
+.
+.
 <br>
 
 ***
