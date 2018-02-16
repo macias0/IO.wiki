@@ -24,6 +24,8 @@
 **3. Wzorce projektowe**
 
 
+***
+
 <br>
 
 
@@ -55,6 +57,8 @@ Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - '
 # **<p align="center">2. Diagramy UML</p>**
 
 <br>
+
+***
 
 # **<p align="center">3. Wzorce projektowe</p>**
 **<u>Klient-Serwer</u>**<br>
