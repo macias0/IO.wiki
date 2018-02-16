@@ -54,6 +54,11 @@ Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - '
 * Moduł sieciowy - odpowiada nawiązanie połączenia i wymianę danych z drugim graczem
 * Moduł logiczny - spaja oba powyższe moduły<br>
 
+
+
+***
+
+
 # **<p align="center">2. Diagramy UML</p>**
 
 <br>
