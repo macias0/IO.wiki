@@ -63,10 +63,6 @@ Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - [
 
 # **<p align="center">2. Moduły</p>**
 
-Diagram sekwencyjny opisujący łączenie aplikacji z wykorzystaniem sieci (kliknij, aby powiększyć):
-[![](https://raw.githubusercontent.com/macias0/IO/master/docs/sequence_diagram_client-server_connection.png)](https://raw.githubusercontent.com/macias0/IO/master/docs/sequence_diagram_client-server_connection.png)
-
-
 Diagram klas wykorzystanych w projekcie (kliknij, aby powiększyć):
 [![](https://raw.githubusercontent.com/macias0/IO/master/docs/class_diagram.png)](https://raw.githubusercontent.com/macias0/IO/master/docs/class_diagram.png)
 
@@ -77,6 +73,9 @@ Diagram aktywności dla przebiegu rozgrywki (kliknij, aby powiększyć):
 **<u>Mediator</u>**
 
 Służy do łączenia logiki gry z GUI. cała komunikacja przetwarzana jest właśnie przez tę klasę.
+
+Diagram sekwencji procesu tworzenia/dołączania do nowej gry (kliknij, aby powiększyć):
+[![](https://raw.githubusercontent.com/macias0/IO/master/docs/Mediator-create_join_game.png)](https://raw.githubusercontent.com/macias0/IO/master/docs/Mediator-create_join_game.png)
 
 Zmienne readonly, ich zmiana wywołuje aktualizację GUI:
 
@@ -116,6 +115,15 @@ Sygnały nasłuchiwane przez GUI:
 **<u>Network</u>**
 
 Klasa odpowiedzialna za łączenie graczy ze sobą oraz komunikacji poprzez sieć. Jest wykorzystywana w postaci singletona w klasie `Mediator`.
+
+Diagram sekwencji procesu tworzenia nowego połączenia sieciowego (kliknij, aby powiększyć):
+[![](https://raw.githubusercontent.com/macias0/IO/master/docs/Network-establishing_connection.png)](https://raw.githubusercontent.com/macias0/IO/master/docs/Network-establishing_connection.png)
+
+Diagram sekwencji procesu przesyłania i odbierania danych (kliknij, aby powiększyć):
+[![](https://raw.githubusercontent.com/macias0/IO/master/docs/Network-send_receive_message.png)](https://raw.githubusercontent.com/macias0/IO/master/docs/Network-send_receive_message.png)
+
+Diagram sekwencji procesu zamykania połączenia (kliknij, aby powiększyć):
+[![](https://raw.githubusercontent.com/macias0/IO/master/docs/Network-close_connection.png)](https://raw.githubusercontent.com/macias0/IO/master/docs/Network-close_connection.png)
 
 **<u>NetworkAction</u>**
 
