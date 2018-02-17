@@ -54,7 +54,7 @@ Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - [
 * Zerowy budżet :)
 
 **<u>Podstawowe moduły</u>**
-* Moduł prezentacji (pliki QML) - odpowiadają za warstwę wizualną aplikacji i interakcje z użytkownikiem
+* Moduł GUI (pliki QML) - odpowiadają za warstwę wizualną aplikacji i interakcje z użytkownikiem
 * Moduł sieciowy - odpowiada nawiązanie połączenia i wymianę danych z drugim graczem
 * Moduł logiczny - spaja oba powyższe moduły<br>
 
