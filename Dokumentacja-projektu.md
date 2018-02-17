@@ -68,13 +68,19 @@ Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - [
 Diagram klas wykorzystanych w projekcie (kliknij, aby powiększyć):
 [![](https://raw.githubusercontent.com/macias0/IO/master/docs/class_diagram.png)](https://raw.githubusercontent.com/macias0/IO/master/docs/class_diagram.png)
 
+
+Diagram przypadków użycia (kliknij, aby powiększyć):
+[![](https://raw.githubusercontent.com/macias0/IO/master/docs/use_case.png)](https://raw.githubusercontent.com/macias0/IO/master/docs/use_case.png)
+
+
 Diagram aktywności dla przebiegu rozgrywki (kliknij, aby powiększyć):
 [![](https://raw.githubusercontent.com/macias0/IO/master/docs/activity_diagram.png)](https://raw.githubusercontent.com/macias0/IO/master/docs/activity_diagram.png)
 
-
+<br><br>
 **<u>Mediator</u>**
 Służy do łączenia logiki gry z GUI. cała komunikacja przetwarzana jest właśnie przez tę klasę.
-<br>
+
+
 Diagram sekwencji procesu tworzenia/dołączania do nowej gry (kliknij, aby powiększyć):
 [![](https://raw.githubusercontent.com/macias0/IO/master/docs/Mediator-create_join_game.png)](https://raw.githubusercontent.com/macias0/IO/master/docs/Mediator-create_join_game.png)
 <br>
