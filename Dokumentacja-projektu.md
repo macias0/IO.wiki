@@ -63,8 +63,9 @@ Celem projektu jest stworzenie sieciowej, dwuosobowej, multiplatformowej gry - [
 
 # **<p align="center">2. Moduły</p>**
 
-Diagram sekwencyjny opisujący łączenie aplikacji z wykorzystaniem sieci:
-![](https://raw.githubusercontent.com/macias0/IO/master/docs/sequence_diagram_client-server_connection.png)
+Diagram sekwencyjny opisujący łączenie aplikacji z wykorzystaniem sieci (kliknij, aby powiększyć):
+[![](https://raw.githubusercontent.com/macias0/IO/master/docs/sequence_diagram_client-server_connection.png)](https://raw.githubusercontent.com/macias0/IO/master/docs/sequence_diagram_client-server_connection.png)
+
 
 Diagram klas wykorzystanych w projekcie:
 ![](https://raw.githubusercontent.com/macias0/IO/master/docs/class_diagram.png)
