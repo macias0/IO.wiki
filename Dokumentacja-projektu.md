@@ -2,6 +2,8 @@
 
 ## <p align="center"><b>Dokumentacja gry <u><i>"Statki"</i><u></b></p>
 
+<p align="center"><i>Pliki źródłowe diagramów znajdują się w folderze "docs" w repozytorium.</i></p>
+
 <br><br>
 
 # **<p align="center">Spis Treści</p>**
