@@ -76,12 +76,12 @@ Diagram aktywności dla przebiegu rozgrywki (kliknij, aby powiększyć):
 
 Diagram sekwencji procesu tworzenia/dołączania do nowej gry (kliknij, aby powiększyć):
 [![](https://raw.githubusercontent.com/macias0/IO/master/docs/Mediator-create_join_game.png)](https://raw.githubusercontent.com/macias0/IO/master/docs/Mediator-create_join_game.png)
+<br>
 
 **<u>Mediator</u>**
-
 Służy do łączenia logiki gry z GUI. cała komunikacja przetwarzana jest właśnie przez tę klasę.
-Zmienne readonly, ich zmiana wywołuje aktualizację GUI:
 
+Zmienne readonly, ich zmiana wywołuje aktualizację GUI:
 * `EView::View activeView` - ekran wyświetlany aktualnie przez GUI
 * `bool yourTurn` - czy trwa tura gracza
 * `boardIsValid` - czy plansza zawiera potrzebne statki
