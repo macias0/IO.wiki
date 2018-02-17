@@ -69,6 +69,9 @@ Diagram sekwencyjny opisujący łączenie aplikacji z wykorzystaniem sieci:
 Diagram klas wykorzystanych w projekcie:
 ![](https://raw.githubusercontent.com/macias0/IO/master/docs/class_diagram.png)
 
+Diagram aktywności dla przebiegu rozgrywki
+![](https://raw.githubusercontent.com/macias0/IO/master/docs/activity_diagram.png)
+
 
 **<u>Mediator</u>**
 
